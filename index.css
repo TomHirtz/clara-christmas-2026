@@ -87,3 +87,26 @@ h1 {
     from { opacity: 1; }
     to   { opacity: 0; }
 }
+
+/* Téléphones uniquement */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    #consigne {
+        font-size: 1.2rem;
+    }
+
+    #cadeau {
+        font-size: 7rem;
+    }
+
+    #text {
+        font-size: 1.75rem;
+    }
+
+    #message {
+        font-size: 1rem;
+    }
+}
