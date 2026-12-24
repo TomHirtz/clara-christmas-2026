@@ -12,4 +12,21 @@ body {
 }
 #cadeau:hover {
     transform: scale(1.2);
+    cursor: pointer;
+}
+
+@keyframes ouverture {
+    0%   { transform: rotate(0);}
+    20%  { transform: rotate(-15deg); }
+    40%  { transform: rotate(15deg); }
+    60%  { transform: rotate(-15deg); }
+    100% { transform: scale(2); opacity: 0;}
+}
+
+#cadeau.ouvert {
+    animation: ouverture 1s forwards;
+}
+
+#text {
+    margin-top: 15%;;
 }
