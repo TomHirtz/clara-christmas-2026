@@ -30,3 +30,20 @@ body {
 #text {
     margin-top: 15%;;
 }
+#text.spawn {
+    animation: spawn 2s forwards;
+}
+
+@keyframes spawn {
+    0% { opacity: 0;}
+    100% { opacity: 100;}
+}
+
+#consigne.dispawn {
+    animation: dispawn 2s forwards;
+}
+
+@keyframes dispawn {
+    0% { opacity: 100;}
+    100% { opacity: 0;}
+}
