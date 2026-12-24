@@ -1,0 +1,10 @@
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 150%;
+    text-align: center;
+}
+
+#cadeau {
+    font-size: 1000%;
+    margin-top: 10%;
+}
